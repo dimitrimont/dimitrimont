@@ -1,7 +1,6 @@
 <h1 align="center">Dimitri Montgomery</h1>
 
 <p align="center">
-  Software engineer and AI researcher<br />
   M.S. Computer Science (AI track), NC State · B.S. Computer Science, UNCW, graduated with Distinction
 </p>
 
